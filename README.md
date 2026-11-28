@@ -41,6 +41,13 @@ npm run build
 npm run preview
 ```
 
+## Usage
+
+1. Open the site and allow camera access when the browser asks — tracking runs on-device, nothing is uploaded.
+2. Choose a piece from the collection.
+3. Move your hand in front of the camera; the piece follows your finger and wrist.
+4. Switch pieces or colours to compare, then reset to start again.
+
 ## Project structure
 
 ```text
